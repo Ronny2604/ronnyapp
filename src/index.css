@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #00FF9D;
+  --color-brand-dark: #00CC7E;
+  --color-bg: #0A0A0A;
+  --color-surface: #121212;
+  --color-surface-light: #1E1E1E;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
